@@ -20,10 +20,14 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
+<img width="1920" height="1080" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/f60c28cc-4a1a-4cad-bd5f-0bcec85a3b9a" />
+
 
 
 
 ## TestBench Program
+<img width="1920" height="1080" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/b3ea8c49-9718-4dc9-902b-53abfb1eed5c" />
+
 
 
 
@@ -84,26 +88,12 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/0af0cb15-fb4a-4e59-8085-156a577cd454" />
+
 
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
-7. Viva-Voce Questions
-1.	What is Boolean function minimization?
-2.	What is a minterm?
-3.	What is a Karnaugh map?
-4.	Why is Boolean minimization required?
-5.	What are universal gates?
-6.	What is the difference between SOP and POS?
-7.	What is the purpose of a Verilog testbench?
-8.	Why is a VCD file generated?
-9.	What is the purpose of ./simv?
-10.	What is the purpose of DVE?
-11.	What is the difference between simulation and synthesis?
-12.	Why are A and C absent from the minimized expression?
-13.	What is the purpose of $dumpfile?
-14.	What is the purpose of $dumpvars?
 
-Result
 Thus, the Boolean function was minimized, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
 
