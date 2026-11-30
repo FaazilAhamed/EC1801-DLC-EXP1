@@ -39,7 +39,7 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 ## Truth Table
  
 <img width="795" height="311" alt="image" src="https://github.com/user-attachments/assets/dd4ba5b9-016b-4ae5-a693-f309c60c4c0e" />
-<img width="690" height="192" alt="Screenshot 2026-11-23 085234" src="https://github.com/user-attachments/assets/bba1579a-da21-4454-b2a3-0d48d0aa210d" />
+
 
 
 ## Simulation Procedure
@@ -82,7 +82,7 @@ o	F
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
- 
+ <img width="690" height="192" alt="Screenshot 2026-11-23 085234" src="https://github.com/user-attachments/assets/bba1579a-da21-4454-b2a3-0d48d0aa210d" />
 ### Expected Result
 The Boolean function
 F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15), which simplifies to F=B'D'+BD.
