@@ -20,13 +20,24 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
-<img width="1920" height="1080" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/f60c28cc-4a1a-4cad-bd5f-0bcec85a3b9a" />
-
+module fun (
+input wire A, 
+input wire B, 
+output wire F 
+); 
+assign F = (~A) | B ;    // F = A' + B 
+endmodule
 
 
 
 ## TestBench Program
-<img width="1920" height="1080" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/b3ea8c49-9718-4dc9-902b-53abfb1eed5c" />
+module fun (
+input wire A, 
+input wire B, 
+output wire F 
+); 
+assign F = (~A) | B ;    // F = A' + B 
+endmodule
 
 
 
@@ -82,7 +93,7 @@ o	F
 5.	Verify that F = 1 whenever B and D are equal.
 6.	Verify that F = 0 whenever B and D are different.
 The waveform should agree with the truth table.
- <img width="690" height="192" alt="Screenshot 2026-11-23 085234" src="https://github.com/user-attachments/assets/bba1579a-da21-4454-b2a3-0d48d0aa210d" />
+ 
 ### Expected Result
 The Boolean function
 F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15), which simplifies to F=B'D'+BD.
